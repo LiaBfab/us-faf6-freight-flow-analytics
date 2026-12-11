@@ -14,7 +14,8 @@ The interactive Streamlit dashboard consists of four integrated tabs:
 - **Regions & Corridors:** Top N origin and destination hubs across all 134 domestic FAF zones and a ranked table of true inter-regional freight corridors (excluding intra-zone self-loops)
 - **International Trade:** Value-ranked breakdown of U.S. import origins and export destinations across all 8 foreign world regions
 
-<img width="1792" height="1015" alt="app_ui_interface" src="https://github.com/user-attachments/assets/a782892c-6452-42fc-bc33-2a4d19772c6f" />
+<img width="2160" height="1548" alt="app_ui_interface" src="https://github.com/user-attachments/assets/d44ebbde-bb85-433b-ba21-d98c136de450" />
+
 
 ## 🎯 Business Objective
 
