@@ -328,5 +328,5 @@ with tab4:
 # --- Footer ---
 st.divider()
 st.caption(
-    "Built by Ijeoma L. Anya | [GitHub Repository](https://github.com/your-username/FAF6-Freight-Analytics) | Data: U.S. DOT BTS (FAF6.0)"
+    "Built by Ijeoma L. Anya | [GitHub Repository](https://github.com/LiaBfab/us-faf6-freight-flow-analytics) | Data: U.S. DOT BTS (FAF6.0)"
 )
