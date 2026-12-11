@@ -1,4 +1,4 @@
-# 🚚 FAF6 U.S. Freight Flow & Operations Analytics Dashboard (Python & Streamlit)
+# 🚚 U.S. FAF6 Freight Flow Analytics (Python & Streamlit)
 
 An end-to-end freight and supply chain analytics solution transforming 1.92 million U.S. Department of Transportation shipping records ($24.77 trillion across 19.63 billion short tons) into audited operational insights, corridor intelligence, and an interactive web dashboard using Google NotebookLM, Jupyter Notebook, Python, Plotly, Streamlit, and GitHub.
 
