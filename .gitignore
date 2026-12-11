@@ -1,0 +1,4 @@
+data/data_raw/
+.ipynb_checkpoints/
+documentation/*
+!documentation/FAF6_Freight_Analytics_Simple_Guide.pdf

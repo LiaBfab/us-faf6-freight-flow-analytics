@@ -1,0 +1,51 @@
+dms_orig_name,dms_dest_name,tons_2022,value_2022,corridor
+Rest of TX,Houston TX,149964.37,120003.95,Rest of TX → Houston TX
+Rest of TX,Corpus Christi TX,120114.23,76395.51,Rest of TX → Corpus Christi TX
+Rest of LA,Mississippi,71899.4,18994.29,Rest of LA → Mississippi
+New Orleans LA-MS (LA Part),Baton Rouge LA,68391.2,49308.75,New Orleans LA-MS (LA Part) → Baton Rouge LA
+North Dakota,Chicago IL-IN-WI (IL Part),65474.64,35362.79,North Dakota → Chicago IL-IN-WI (IL Part)
+Mississippi,Rest of AL,61457.53,23011.46,Mississippi → Rest of AL
+Rest of LA,New Orleans LA-MS (LA Part),60767.51,32050.99,Rest of LA → New Orleans LA-MS (LA Part)
+Rest of TX,Beaumont TX,56079.67,40433.31,Rest of TX → Beaumont TX
+Los Angeles CA,San Francisco CA,55964.84,128632.35,Los Angeles CA → San Francisco CA
+New York NY-NJ-CT-PA (NJ Part),New York NY-NJ-CT-PA (CT Part),49829.75,10891.83,New York NY-NJ-CT-PA (NJ Part) → New York NY-NJ-CT-PA (CT Part)
+Rest of TX,Dallas-Fort Worth TX-OK (TX Part),44118.32,49449.95,Rest of TX → Dallas-Fort Worth TX-OK (TX Part)
+Dallas-Fort Worth TX-OK (TX Part),Houston TX,44050.18,76479.5,Dallas-Fort Worth TX-OK (TX Part) → Houston TX
+Dallas-Fort Worth TX-OK (TX Part),Rest of TX,43484.32,68646.0,Dallas-Fort Worth TX-OK (TX Part) → Rest of TX
+North Dakota,Minneapolis-St. Paul MN-WI (MN Part),38498.31,21682.03,North Dakota → Minneapolis-St. Paul MN-WI (MN Part)
+New York NY-NJ-CT-PA (NJ Part),New York NY-NJ-CT-PA (NY Part),37604.83,110406.16,New York NY-NJ-CT-PA (NJ Part) → New York NY-NJ-CT-PA (NY Part)
+Rest of CA,Los Angeles CA,36466.97,33978.48,Rest of CA → Los Angeles CA
+Houston TX,Rest of TX,35421.57,67503.89,Houston TX → Rest of TX
+San Francisco CA,Los Angeles CA,34846.51,84713.96,San Francisco CA → Los Angeles CA
+Baton Rouge LA,New Orleans LA-MS (LA Part),34586.15,19928.0,Baton Rouge LA → New Orleans LA-MS (LA Part)
+Rest of KY,Rest of TN,33430.31,13321.99,Rest of KY → Rest of TN
+Rest of PA,New York NY-NJ-CT-PA (NJ Part),32503.48,28093.9,Rest of PA → New York NY-NJ-CT-PA (NJ Part)
+Rest of TX,New Orleans LA-MS (LA Part),31140.92,16728.7,Rest of TX → New Orleans LA-MS (LA Part)
+West Virginia,Rest of OH,31008.54,4527.5,West Virginia → Rest of OH
+Rest of OK,Oklahoma City OK,30493.23,7406.95,Rest of OK → Oklahoma City OK
+San Antonio TX,Rest of TX,30070.44,24772.74,San Antonio TX → Rest of TX
+Rest of WA,Seattle WA,29999.22,24412.09,Rest of WA → Seattle WA
+North Dakota,Houston TX,27975.68,16409.39,North Dakota → Houston TX
+Rest of PA,West Virginia,27970.59,7681.82,Rest of PA → West Virginia
+Rest of MN,Rest of IA,27513.06,13397.66,Rest of MN → Rest of IA
+Rest of MN,Minneapolis-St. Paul MN-WI (MN Part),27497.22,22250.39,Rest of MN → Minneapolis-St. Paul MN-WI (MN Part)
+Rest of FL,Orlando FL,27101.64,9850.51,Rest of FL → Orlando FL
+West Virginia,Rest of KY,27029.47,8975.11,West Virginia → Rest of KY
+Rest of IL,New Orleans LA-MS (LA Part),26560.18,10622.68,Rest of IL → New Orleans LA-MS (LA Part)
+Rest of PA,Philadelphia PA-NJ-DE-MD (PA Part),26533.07,27383.15,Rest of PA → Philadelphia PA-NJ-DE-MD (PA Part)
+Rest of IA,Des Moines IA,26384.21,17415.46,Rest of IA → Des Moines IA
+New Mexico,Phoenix AZ,25770.75,8243.72,New Mexico → Phoenix AZ
+Rest of TX,Baton Rouge LA,25651.97,12174.96,Rest of TX → Baton Rouge LA
+Rest of LA,Baton Rouge LA,25598.16,12659.56,Rest of LA → Baton Rouge LA
+Rest of MI,Detroit MI,24550.86,35162.08,Rest of MI → Detroit MI
+Arkansas,Mississippi,23980.6,12595.9,Arkansas → Mississippi
+Beaumont TX,Houston TX,23553.57,21023.81,Beaumont TX → Houston TX
+San Antonio TX,Houston TX,22908.43,30423.32,San Antonio TX → Houston TX
+Houston TX,Beaumont TX,22844.63,21298.18,Houston TX → Beaumont TX
+Rest of TX,Rest of LA,22692.49,13402.82,Rest of TX → Rest of LA
+Wyoming,Rest of TX,22566.84,730.78,Wyoming → Rest of TX
+Wyoming,Salt Lake City UT,22153.91,7275.31,Wyoming → Salt Lake City UT
+Rest of WI,Milwaukee WI,21961.89,19200.6,Rest of WI → Milwaukee WI
+Seattle WA,Portland OR-WA (WA Part),21496.31,15530.91,Seattle WA → Portland OR-WA (WA Part)
+Rest of LA,Lake Charles-Jennings LA,21337.68,15072.22,Rest of LA → Lake Charles-Jennings LA
+Rest of TX,Lake Charles-Jennings LA,21257.01,12335.24,Rest of TX → Lake Charles-Jennings LA
