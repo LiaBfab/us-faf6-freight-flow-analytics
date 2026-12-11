@@ -2,6 +2,9 @@
 
 An end-to-end freight and supply chain analytics solution transforming 1.92 million U.S. Department of Transportation shipping records ($24.77 trillion across 19.63 billion short tons) into audited operational insights, corridor intelligence, and an interactive web dashboard using Google NotebookLM, Jupyter Notebook, Python, Plotly, Streamlit, and GitHub.
 
+<img width="1792" height="1015" alt="app_ui_interface" src="https://github.com/user-attachments/assets/a782892c-6452-42fc-bc33-2a4d19772c6f" />
+
+
 ## 📖 Project Overview
 
 National freight networks move billions of tons of essential commodities every year, yet raw government shipping ledgers rarely reveal how physical bulk capacity and economic value density diverge across modes, commodities, and regional gateways.
