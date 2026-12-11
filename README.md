@@ -62,7 +62,7 @@
 
 
 
-**\*\*\[Launch Live Streamlit Dashboard](https://faf6-us-freight-analytics.streamlit.app)\*\*** 
+**\*\*\[Launch Live Streamlit Dashboard](https://us-faf6-freight-flow-analytics.streamlit.app)\*\*** 
 
 
 
