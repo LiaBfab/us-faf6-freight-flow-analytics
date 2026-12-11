@@ -2,9 +2,6 @@
 
 An end-to-end freight and supply chain analytics solution transforming 1.92 million U.S. Department of Transportation shipping records ($24.77 trillion across 19.63 billion short tons) into audited operational insights, corridor intelligence, and an interactive web dashboard using Google NotebookLM, Jupyter Notebook, Python, Plotly, Streamlit, and GitHub.
 
-<img width="1792" height="1015" alt="app_ui_interface" src="https://github.com/user-attachments/assets/a782892c-6452-42fc-bc33-2a4d19772c6f" />
-
-
 ## 📖 Project Overview
 
 National freight networks move billions of tons of essential commodities every year, yet raw government shipping ledgers rarely reveal how physical bulk capacity and economic value density diverge across modes, commodities, and regional gateways.
@@ -16,6 +13,8 @@ The interactive Streamlit dashboard consists of four integrated tabs:
 - **Commodities:** Side-by-side Top N rankings by weight (Billion Short Tons) vs. value (Trillion USD) and a log-scale Volume vs. Value bubble chart sized by Value Density ($/Ton)
 - **Regions & Corridors:** Top N origin and destination hubs across all 134 domestic FAF zones and a ranked table of true inter-regional freight corridors (excluding intra-zone self-loops)
 - **International Trade:** Value-ranked breakdown of U.S. import origins and export destinations across all 8 foreign world regions
+
+<img width="1792" height="1015" alt="app_ui_interface" src="https://github.com/user-attachments/assets/a782892c-6452-42fc-bc33-2a4d19772c6f" />
 
 ## 🎯 Business Objective
 
