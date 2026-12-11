@@ -204,16 +204,16 @@ FAF6_Freight_Analytics_Project_Python
     └── data_raw/  (local-only raw FAF6.0 files; excluded via .gitignore)
 ```
 
-## 🚀 Run Locally
+---
+# 👩‍💻 About the Author
 
-1. Clone the repository and install dependencies:
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/FAF6-Freight-Analytics.git
-   cd FAF6-Freight-Analytics
-   pip install -r requirements.txt
-   ```
-2. Launch the interactive Streamlit dashboard (runs immediately using the pre-aggregated CSVs in `outputs/tables/`):
-   ```bash
-   streamlit run app.py
-   ```
-3. *(Optional)* To reproduce the full Jupyter cleaning and export workflow, download `FAF6.0.csv` and `FAF6_Metadata.xlsx` from the U.S. DOT BTS portal, place them inside `data/data_raw/FAF6.0/`, and run `notebooks/FAF6_Freight_Analytics.ipynb`.
+**Ijeoma Lorretta, Anya**
+
+Operations & Data Analyst
+
+I enjoy transforming operational data into meaningful insights that support better business decisions. My interests include logistics analytics, supply chain performance, business intelligence, and dashboard design.
+
+**Connect with me:**
+
+* **LinkedIn:** https://www.linkedin.com/in/ijeoma-lorretta-anya
+* **GitHub:** https://github.com/LiaBfab
