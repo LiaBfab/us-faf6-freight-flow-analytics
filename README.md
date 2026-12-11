@@ -1,4 +1,4 @@
-**# 🚚 FAF6 U.S. Freight Flow \& Operations Analytics Dashboard (Python \& Streamlit)**
+# 🚚 FAF6 U.S. Freight Flow \& Operations Analytics Dashboard (Python \& Streamlit)
 
 
 
@@ -6,7 +6,7 @@
 
 
 
-**## 📖 Project Overview**
+## 📖 Project Overview
 
 
 
