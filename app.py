@@ -59,7 +59,7 @@ def reset_all_filters():
 header_col, filter_col = st.columns([4, 1], vertical_alignment="bottom")
 
 with header_col:
-    st.title("FAF6 U.S. Freight Flow Analytics (2022)")
+    st.title("U.S. FAF6 Freight Flow Analytics (2022)")
     st.caption(
         "Interactive Operations Analytics Dashboard | Source: U.S. DOT Bureau of Transportation Statistics (FAF6.0 Regional Database)"
     )
