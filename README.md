@@ -8,12 +8,6 @@ National freight networks move billions of tons of essential commodities every y
 
 This project demonstrates an end-to-end Python analytics and dashboard engineering workflow, combining source-grounded framework research in Google NotebookLM, reproducible data auditing and exploratory analysis in Jupyter Notebook (Pandas, NumPy, Matplotlib, Seaborn), and interactive visualization in Plotly and Streamlit to analyze the U.S. DOT Freight Analysis Framework Version 6 (FAF6.0) across 1,921,887 validated 2022 freight records.
 
-The interactive Streamlit dashboard consists of four integrated tabs:
-- **Trade & Modes:** National volume distribution across Domestic, Import, and Export flows alongside a toggleable Volume vs. Value breakdown across all 8 domestic transportation modes
-- **Commodities:** Side-by-side Top N rankings by weight (Billion Short Tons) vs. value (Trillion USD) and a log-scale Volume vs. Value bubble chart sized by Value Density ($/Ton)
-- **Regions & Corridors:** Top N origin and destination hubs across all 134 domestic FAF zones and a ranked table of true inter-regional freight corridors (excluding intra-zone self-loops)
-- **International Trade:** Value-ranked breakdown of U.S. import origins and export destinations across all 8 foreign world regions
-
 <img width="2160" height="1548" alt="app_ui_interface" src="https://github.com/user-attachments/assets/d44ebbde-bb85-433b-ba21-d98c136de450" />
 
 ---
@@ -89,6 +83,11 @@ Static high-resolution analytical charts, the reproducible Jupyter Notebook, and
 
 **Note:** Use the live Streamlit Community Cloud link to open the **Filter Freight Flows** popover button, toggle Trade Types and Domestic Transportation Modes with clickable pills, adjust Top N rankings, and explore all four interactive Plotly tabs directly in your browser; no local Python installation required.
 
+The interactive Streamlit dashboard consists of four integrated tabs:
+- **Trade & Modes:** National volume distribution across Domestic, Import, and Export flows alongside a toggleable Volume vs. Value breakdown across all 8 domestic transportation modes
+- **Commodities:** Side-by-side Top N rankings by weight (Billion Short Tons) vs. value (Trillion USD) and a log-scale Volume vs. Value bubble chart sized by Value Density ($/Ton)
+- **Regions & Corridors:** Top N origin and destination hubs across all 134 domestic FAF zones and a ranked table of true inter-regional freight corridors (excluding intra-zone self-loops)
+- **International Trade:** Value-ranked breakdown of U.S. import origins and export destinations across all 8 foreign world regions
 
 
 ## 📊 Dashboard Features
