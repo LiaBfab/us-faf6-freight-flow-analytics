@@ -16,7 +16,7 @@ The interactive Streamlit dashboard consists of four integrated tabs:
 
 <img width="2160" height="1548" alt="app_ui_interface" src="https://github.com/user-attachments/assets/d44ebbde-bb85-433b-ba21-d98c136de450" />
 
-
+---
 ## 🎯 Business Objective
 
 Design an interactive freight operations analytics workflow and web dashboard that enables supply chain planners, analysts, and infrastructure stakeholders to monitor:
@@ -29,24 +29,7 @@ Design an interactive freight operations analytics workflow and web dashboard th
 
 while translating active filter selections into real-time KPIs and actionable infrastructure and risk-mitigation recommendations.
 
-## 🌐 Explore the Interactive Dashboard
-
-You can interact with the live application directly via Streamlit Community Cloud:
-
-**[Launch Live Streamlit Dashboard](https://us-faf6-freight-flow-analytics.streamlit.app)** 
-
-Static high-resolution analytical charts, the reproducible Jupyter Notebook, and plain-English project documentation are also included in this repository for quick review.
-
-**Note:** Use the live Streamlit Community Cloud link to open the **Filter Freight Flows** popover button, toggle Trade Types and Domestic Transportation Modes with clickable pills, adjust Top N rankings, and explore all four interactive Plotly tabs directly in your browser; no local Python installation required.
-
-## 📂 Data Source
-
-- **Dataset:** U.S. Department of Transportation, Bureau of Transportation Statistics: Freight Analysis Framework Version 6 (`FAF6.0.csv` and `FAF6_Metadata.xlsx`)
-- **Scope:**
-  - **Full Dataset:** 1,921,887 records across 11 columns (~161 MB raw CSV)
-  - **Reporting Period:** Full-Year 2022 benchmark snapshot (constant 2022 USD and thousands of short tons)
-  - **Geographic & Classification Coverage:** 134 domestic FAF zones, 8 foreign world regions, 42 SCTG2 commodity groups, 8 domestic transportation modes, and 3 trade types (Domestic, Import, Export)
-  - **Zero-Value Exception Population:** 356 records representing 53.4 million short tons with `$0` commercial value, audited and confirmed as SCTG2 code `41` (*Waste and scrap*)
+---
 
 ## ❓ Business Questions Answered
 
@@ -69,6 +52,45 @@ The analysis and dashboard were built around operational investigation rather th
 - Once local intra-regional trips are separated out, which inter-regional corridors carry the heaviest volume and highest value?
 - Which foreign world regions dominate U.S. import value, import physical weight, and export demand?
 
+---
+
+## 📂 Data Source
+
+- **Dataset:** U.S. Department of Transportation, Bureau of Transportation Statistics: Freight Analysis Framework Version 6 (`FAF6.0.csv` and `FAF6_Metadata.xlsx`)
+- **Scope:**
+  - **Full Dataset:** 1,921,887 records across 11 columns (~161 MB raw CSV)
+  - **Reporting Period:** Full-Year 2022 benchmark snapshot (constant 2022 USD and thousands of short tons)
+  - **Geographic & Classification Coverage:** 134 domestic FAF zones, 8 foreign world regions, 42 SCTG2 commodity groups, 8 domestic transportation modes, and 3 trade types (Domestic, Import, Export)
+  - **Zero-Value Exception Population:** 356 records representing 53.4 million short tons with `$0` commercial value, audited and confirmed as SCTG2 code `41` (*Waste and scrap*)
+
+---
+
+## 🛠 Technical Stack
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Google NotebookLM** | Source-grounded research across 7 official FHWA/BTS documents (User Guide, Metadata, Zone IDs, FAQs); generated data definitions, verification checklists, and project guide synthesis |
+| **Jupyter Notebook (Anaconda)** | Selected over Google Colab as the local Python environment (`analytics` env) for fast 161 MB CSV I/O, data auditing, exploratory analysis, static charts, and summary table exports |
+| **Python (Pandas, NumPy, OpenPyXL)** | Raw CSV ingestion, structural null verification, zero-value anomaly auditing, Excel metadata validation, categorical typing, aggregation, and KPI engineering |
+| **Matplotlib & Seaborn** | High-resolution static analytical charts comparing weight vs. value across commodities, modes, regions, and international trade partners |
+| **Plotly Express** | Interactive bar charts, log-scale bubble scatter plots, and dynamic hover tooltips inside the web application |
+| **Streamlit (v1.68.0) & Community Cloud** | Widescreen interactive 4-tab dashboard (`app.py`) with `st.popover`, `st.pills`, `st.session_state`, and permanent public cloud hosting |
+| **Git & GitHub** | Version control, `.gitignore` exclusion of the 161 MB raw dataset, clean dependency management (`requirements.txt`), and public portfolio presentation |
+
+---
+
+## 🌐 Explore the Interactive Dashboard
+
+You can interact with the live application directly via Streamlit Community Cloud:
+
+**[Launch Live Streamlit Dashboard](https://us-faf6-freight-flow-analytics.streamlit.app)** 
+
+Static high-resolution analytical charts, the reproducible Jupyter Notebook, and plain-English project documentation are also included in this repository for quick review.
+
+**Note:** Use the live Streamlit Community Cloud link to open the **Filter Freight Flows** popover button, toggle Trade Types and Domestic Transportation Modes with clickable pills, adjust Top N rankings, and explore all four interactive Plotly tabs directly in your browser; no local Python installation required.
+
+
+
 ## 📊 Dashboard Features
 
 **Executive KPIs (Dynamically Recalculated on Filter Change)**
@@ -89,17 +111,6 @@ The analysis and dashboard were built around operational investigation rather th
 - **Log-Scale Value Density Explorer:** Interactive Plotly bubble scatter plots all active commodities by tonnage vs. value on logarithmic axes with hover tooltips and bubble sizing by `$/Ton`.
 - **Automatic Cache Refresh:** File-modification caching (`os.path.getmtime`) ensures the dashboard updates automatically whenever summary CSVs are re-exported from Jupyter Notebook.
 
-## 🛠 Technical Stack
-
-| Tool | Purpose |
-| :--- | :--- |
-| **Google NotebookLM** | Source-grounded research across 7 official FHWA/BTS documents (User Guide, Metadata, Zone IDs, FAQs); generated data definitions, verification checklists, and project guide synthesis |
-| **Jupyter Notebook (Anaconda)** | Selected over Google Colab as the local Python environment (`analytics` env) for fast 161 MB CSV I/O, data auditing, exploratory analysis, static charts, and summary table exports |
-| **Python (Pandas, NumPy, OpenPyXL)** | Raw CSV ingestion, structural null verification, zero-value anomaly auditing, Excel metadata validation, categorical typing, aggregation, and KPI engineering |
-| **Matplotlib & Seaborn** | High-resolution static analytical charts comparing weight vs. value across commodities, modes, regions, and international trade partners |
-| **Plotly Express** | Interactive bar charts, log-scale bubble scatter plots, and dynamic hover tooltips inside the web application |
-| **Streamlit (v1.68.0) & Community Cloud** | Widescreen interactive 4-tab dashboard (`app.py`) with `st.popover`, `st.pills`, `st.session_state`, and permanent public cloud hosting |
-| **Git & GitHub** | Version control, `.gitignore` exclusion of the 161 MB raw dataset, clean dependency management (`requirements.txt`), and public portfolio presentation |
 
 ## 🗂 Data Architecture & Pre-Aggregated Layer
 
