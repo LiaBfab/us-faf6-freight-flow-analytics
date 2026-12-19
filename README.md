@@ -111,6 +111,43 @@ Static high-resolution analytical charts, the reproducible Jupyter Notebook, and
 - **Log-Scale Value Density Explorer:** Interactive Plotly bubble scatter plots all active commodities by tonnage vs. value on logarithmic axes with hover tooltips and bubble sizing by `$/Ton`.
 - **Automatic Cache Refresh:** File-modification caching (`os.path.getmtime`) ensures the dashboard updates automatically whenever summary CSVs are re-exported from Jupyter Notebook.
 
+---
+
+## 📈 Key Findings & Recommendations
+
+**1. National Baseline & The $1.05T International Value Gap**
+- **Finding:** U.S. freight totaled **19.63B short tons** and **$24.77T** in 2022 ($1,262/ton average). Domestic freight drove 88.07% of tonnage (17.29B tons) and 79.05% of value ($19.58T). Imports (1.19B tons; $3.12T) carried **2.3x the value density** of domestic flows ($2,622/ton vs. $1,132/ton), creating a $1.05T freight value deficit against Exports (1.15B tons; $2.07T) despite nearly identical physical weight.
+- **Recommendation:** Evaluate international port investments by dollar-at-risk and dwell sensitivity rather than raw tonnage alone, since inbound international cargo carries disproportionately higher economic exposure per ton.
+
+**2. America's Two Supply Chains (Commodity Divergence)**
+- **Finding:** There is **zero overlap** between the Top 5 commodities by weight and the Top 5 by value, and only 3 commodities overlap across the Top 10 (*Gasoline*, *Natural gas & fossil products*, *Other foodstuffs*). *Natural gas & fossil products* (3.08B tons) and *Gravel* (2.25B tons at ~$13.55/ton) dominate weight, whereas *Electronics* ($2.48T at $16,410/ton) and *Pharmaceuticals* ($1.66T on just 0.22% of weight at $38,292/ton) dominate value.
+- **Recommendation:** Separate capital planning into two distinct tracks: heavy throughput capacity for bulk energy and construction aggregates versus speed, cold-chain integrity, and schedule reliability for high-value electronics and healthcare goods.
+
+**3. Highway Dependence vs. High-Value Modes**
+- **Finding:** *Trucking* carries **62.15% of all tonnage** (12.20B tons) and **70.79% of all value** ($17.53T). *Pipeline* (19.03%) and *Rail* (9.31%) anchor bulk weight, while *Multiple modes & mail* ranks #2 in value ($3.20T / 12.93%) and *Air* moves **$695.3B** (2.81% of value) on just **0.04% of weight** ($79,364/ton).
+- **Recommendation:** Reduce over-reliance on highway corridors by shifting medium- and long-haul inter-regional shipments toward rail and multimodal networks, buffering operations against driver shortages, fuel volatility, and highway bottlenecks.
+
+**4. Regional Hub Divergence (Gulf Coast Bulk vs. West Coast Value)**
+- **Finding:** Only 4 of the Top 10 origin regions overlap between weight and value. Texas and Gulf Coast hubs anchor physical volume (*Rest of TX* at 863.6M tons outbound; *Houston TX* at 902.9M tons inbound), whereas *Los Angeles CA* leads outbound economic value (**$1.79T / 7.23%**).
+- **Recommendation:** Tailor regional resilience plans to hub profiles: fortify Gulf Coast energy and pipeline infrastructure against severe weather while prioritizing container terminal velocity and drayage efficiency in Southern California.
+
+**5. Critical Inter-Regional Corridors**
+- **Finding:** Separating local deliveries revealed that bulk tonnage concentrates along Gulf Coast energy feeders (*Rest of TX -> Houston TX* at 150.0M tons; *Rest of TX -> Corpus Christi TX* at 120.1M tons), while the highest-value Top 10 inter-regional corridor connects *Los Angeles -> San Francisco* (**$128.6B**).
+- **Recommendation:** Focus bulk corridor maintenance on Texas feeder infrastructure and prioritize congestion mitigation and multimodal alternatives along California's coastal economic artery.
+
+**6. International Trade Partner Concentration**
+- **Finding:** *Eastern Asia* leads U.S. import value (**$862.4B / 27.63%**), *Canada* leads import physical tonnage (**460.9M tons / 38.72%**), and *Europe* ranks #1 for U.S. export value (**$447.4B / 21.65%**). *Electronics*, *Motorized vehicles*, *Machinery*, and *Crude petroleum* rank in the Top 4 for both imports and exports.
+- **Recommendation:** Build dual-sourcing and port-rerouting contingencies around Eastern Asia supply lines for high-value electronics and manufacturing components, alongside cross-border rail and pipeline continuity plans with Canada.
+
+## 📌 Methodological Limitations
+
+- **Single-Year Snapshot:** This initial FAF6.0 release covers 2022 annual totals only, excluding seasonal spikes and multi-year trends.
+- **No Live Congestion or Delay Telemetry:** FAF6 estimates annual tonnage and constant-dollar value, not transit times, highway congestion, or port dwell times.
+- **No Ton-Miles (`tmiles`):** Distance-weighted metrics are omitted from this base DOT release and were not fabricated.
+- **Gateway Attribution:** For international flows, `dms_orig` on imports reflects the U.S. zone of entry and `dms_dest` on exports reflects the U.S. zone of exit.
+
+---
+
 
 ## 🗂 Data Architecture & Pre-Aggregated Layer
 
@@ -155,38 +192,7 @@ Handling a 161 MB file in Google Colab introduced repeated Drive-mount overhead 
 Ranking raw origin-destination pairs surfaced exclusively intra-zone deliveries rather than cross-regional freight arteries.
 - **Solution:** Filtered out self-loops (`dms_orig != dms_dest`) for corridor analysis, exposing true national bulk feeders and high-value inter-regional routes.
 
-## 📈 Key Findings & Recommendations
 
-**1. National Baseline & The $1.05T International Value Gap**
-- **Finding:** U.S. freight totaled **19.63B short tons** and **$24.77T** in 2022 ($1,262/ton average). Domestic freight drove 88.07% of tonnage (17.29B tons) and 79.05% of value ($19.58T). Imports (1.19B tons; $3.12T) carried **2.3x the value density** of domestic flows ($2,622/ton vs. $1,132/ton), creating a $1.05T freight value deficit against Exports (1.15B tons; $2.07T) despite nearly identical physical weight.
-- **Recommendation:** Evaluate international port investments by dollar-at-risk and dwell sensitivity rather than raw tonnage alone, since inbound international cargo carries disproportionately higher economic exposure per ton.
-
-**2. America's Two Supply Chains (Commodity Divergence)**
-- **Finding:** There is **zero overlap** between the Top 5 commodities by weight and the Top 5 by value, and only 3 commodities overlap across the Top 10 (*Gasoline*, *Natural gas & fossil products*, *Other foodstuffs*). *Natural gas & fossil products* (3.08B tons) and *Gravel* (2.25B tons at ~$13.55/ton) dominate weight, whereas *Electronics* ($2.48T at $16,410/ton) and *Pharmaceuticals* ($1.66T on just 0.22% of weight at $38,292/ton) dominate value.
-- **Recommendation:** Separate capital planning into two distinct tracks: heavy throughput capacity for bulk energy and construction aggregates versus speed, cold-chain integrity, and schedule reliability for high-value electronics and healthcare goods.
-
-**3. Highway Dependence vs. High-Value Modes**
-- **Finding:** *Trucking* carries **62.15% of all tonnage** (12.20B tons) and **70.79% of all value** ($17.53T). *Pipeline* (19.03%) and *Rail* (9.31%) anchor bulk weight, while *Multiple modes & mail* ranks #2 in value ($3.20T / 12.93%) and *Air* moves **$695.3B** (2.81% of value) on just **0.04% of weight** ($79,364/ton).
-- **Recommendation:** Reduce over-reliance on highway corridors by shifting medium- and long-haul inter-regional shipments toward rail and multimodal networks, buffering operations against driver shortages, fuel volatility, and highway bottlenecks.
-
-**4. Regional Hub Divergence (Gulf Coast Bulk vs. West Coast Value)**
-- **Finding:** Only 4 of the Top 10 origin regions overlap between weight and value. Texas and Gulf Coast hubs anchor physical volume (*Rest of TX* at 863.6M tons outbound; *Houston TX* at 902.9M tons inbound), whereas *Los Angeles CA* leads outbound economic value (**$1.79T / 7.23%**).
-- **Recommendation:** Tailor regional resilience plans to hub profiles: fortify Gulf Coast energy and pipeline infrastructure against severe weather while prioritizing container terminal velocity and drayage efficiency in Southern California.
-
-**5. Critical Inter-Regional Corridors**
-- **Finding:** Separating local deliveries revealed that bulk tonnage concentrates along Gulf Coast energy feeders (*Rest of TX -> Houston TX* at 150.0M tons; *Rest of TX -> Corpus Christi TX* at 120.1M tons), while the highest-value Top 10 inter-regional corridor connects *Los Angeles -> San Francisco* (**$128.6B**).
-- **Recommendation:** Focus bulk corridor maintenance on Texas feeder infrastructure and prioritize congestion mitigation and multimodal alternatives along California's coastal economic artery.
-
-**6. International Trade Partner Concentration**
-- **Finding:** *Eastern Asia* leads U.S. import value (**$862.4B / 27.63%**), *Canada* leads import physical tonnage (**460.9M tons / 38.72%**), and *Europe* ranks #1 for U.S. export value (**$447.4B / 21.65%**). *Electronics*, *Motorized vehicles*, *Machinery*, and *Crude petroleum* rank in the Top 4 for both imports and exports.
-- **Recommendation:** Build dual-sourcing and port-rerouting contingencies around Eastern Asia supply lines for high-value electronics and manufacturing components, alongside cross-border rail and pipeline continuity plans with Canada.
-
-## 📌 Methodological Limitations
-
-- **Single-Year Snapshot:** This initial FAF6.0 release covers 2022 annual totals only, excluding seasonal spikes and multi-year trends.
-- **No Live Congestion or Delay Telemetry:** FAF6 estimates annual tonnage and constant-dollar value, not transit times, highway congestion, or port dwell times.
-- **No Ton-Miles (`tmiles`):** Distance-weighted metrics are omitted from this base DOT release and were not fabricated.
-- **Gateway Attribution:** For international flows, `dms_orig` on imports reflects the U.S. zone of entry and `dms_dest` on exports reflects the U.S. zone of exit.
 
 ## 📂 Repository Structure
 
