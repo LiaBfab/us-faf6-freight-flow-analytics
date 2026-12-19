@@ -10,7 +10,7 @@ This project demonstrates an end-to-end Python analytics and dashboard engineeri
 
 <img width="2160" height="1548" alt="app_ui_interface" src="https://github.com/user-attachments/assets/d44ebbde-bb85-433b-ba21-d98c136de450" />
 
----
+
 ## 🎯 Business Objective
 
 Design an interactive freight operations analytics workflow and web dashboard that enables supply chain planners, analysts, and infrastructure stakeholders to monitor:
@@ -23,7 +23,7 @@ Design an interactive freight operations analytics workflow and web dashboard th
 
 while translating active filter selections into real-time KPIs and actionable infrastructure and risk-mitigation recommendations.
 
----
+
 
 ## ❓ Business Questions Answered
 
@@ -46,7 +46,7 @@ The analysis and dashboard were built around operational investigation rather th
 - Once local intra-regional trips are separated out, which inter-regional corridors carry the heaviest volume and highest value?
 - Which foreign world regions dominate U.S. import value, import physical weight, and export demand?
 
----
+
 
 ## 📂 Data Source
 
@@ -57,7 +57,7 @@ The analysis and dashboard were built around operational investigation rather th
   - **Geographic & Classification Coverage:** 134 domestic FAF zones, 8 foreign world regions, 42 SCTG2 commodity groups, 8 domestic transportation modes, and 3 trade types (Domestic, Import, Export)
   - **Zero-Value Exception Population:** 356 records representing 53.4 million short tons with `$0` commercial value, audited and confirmed as SCTG2 code `41` (*Waste and scrap*)
 
----
+
 
 ## 🛠 Technical Stack
 
@@ -71,7 +71,7 @@ The analysis and dashboard were built around operational investigation rather th
 | **Streamlit (v1.68.0) & Community Cloud** | Widescreen interactive 4-tab dashboard (`app.py`) with `st.popover`, `st.pills`, `st.session_state`, and permanent public cloud hosting |
 | **Git & GitHub** | Version control, `.gitignore` exclusion of the 161 MB raw dataset, clean dependency management (`requirements.txt`), and public portfolio presentation |
 
----
+
 
 ## 🌐 Explore the Interactive Dashboard
 
@@ -110,7 +110,7 @@ The interactive Streamlit dashboard consists of four integrated tabs:
 - **Log-Scale Value Density Explorer:** Interactive Plotly bubble scatter plots all active commodities by tonnage vs. value on logarithmic axes with hover tooltips and bubble sizing by `$/Ton`.
 - **Automatic Cache Refresh:** File-modification caching (`os.path.getmtime`) ensures the dashboard updates automatically whenever summary CSVs are re-exported from Jupyter Notebook.
 
----
+
 
 ## 📈 Key Findings & Recommendations
 
@@ -145,7 +145,7 @@ The interactive Streamlit dashboard consists of four integrated tabs:
 - **No Ton-Miles (`tmiles`):** Distance-weighted metrics are omitted from this base DOT release and were not fabricated.
 - **Gateway Attribution:** For international flows, `dms_orig` on imports reflects the U.S. zone of entry and `dms_dest` on exports reflects the U.S. zone of exit.
 
----
+
 
 
 ## 🗂 Data Architecture & Pre-Aggregated Layer
@@ -223,7 +223,7 @@ FAF6_Freight_Analytics_Project_Python
     └── data_raw/  (local-only raw FAF6.0 files; excluded via .gitignore)
 ```
 
----
+
 # 👩‍💻 About the Author
 
 **Ijeoma Lorretta, Anya**
